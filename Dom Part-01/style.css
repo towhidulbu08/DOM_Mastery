@@ -1,0 +1,8 @@
+p {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  border: 5px solid seagreen;
+  scale: 0.8;
+  transition: all linear 1s;
+}
